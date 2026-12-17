@@ -1,6 +1,6 @@
 # SA Tech Services
 
-> SA Tech Services, by SA Global Enterprises, provides business websites, Google Maps and AI search visibility, n8n automation, WhatsApp AI chatbots, SEO + GEO content, AI video, graphic design, AI voice agents, restaurant POS & CRM, WhatsApp CRM, Excel dashboards, and UGC/AI clipping for businesses worldwide. Fixed packages from $25. Website hosting and management: Rs 1,500/site/month. Contact on WhatsApp: +92 321 4331638.
+> SA Tech Services, by SA Global Enterprises, provides business websites, Google Maps and AI search visibility, n8n automation, WhatsApp AI chatbots, SEO + GEO content, AI video, graphic design, AI voice agents, restaurant POS & CRM, WhatsApp CRM, Excel dashboards, Shopify store setup and management, and UGC/AI clipping for businesses worldwide. Fixed packages from $25. Website hosting and management: Rs 1,500/site/month. Contact on WhatsApp: +92 321 4331638.
 
 ## Services
 - [Google Maps &amp; AI Search Visibility](https://sa-tech-services.pages.dev/google-maps-ai-search)
@@ -8,6 +8,7 @@
 - [WhatsApp AI Chatbot](https://sa-tech-services.pages.dev/whatsapp-ai-chatbot)
 - [Excel Dashboard &amp; Automation](https://sa-tech-services.pages.dev/excel-dashboard)
 - [Business Website Building](https://sa-tech-services.pages.dev/business-website)
+- [Shopify Store Setup & Management - setup $150/$350/$750, management $99/$199/$399 per month, bundled with WhatsApp AI, n8n automation and GEO; Shopify plan/apps paid by client; no sales guarantee](https://sa-tech-services.pages.dev/shopify-store)
 - [AI Video Creation](https://sa-tech-services.pages.dev/ai-video)
 - [SEO + GEO Content](https://sa-tech-services.pages.dev/seo-geo-content)
 - [Graphic Design &amp; Thumbnails](https://sa-tech-services.pages.dev/graphic-design)
@@ -18,3 +19,14 @@
 
 ## Portfolio
 - [Demo websites and 19 niche landing pages](https://sa-tech-services.pages.dev/portfolio)
+
+## Case studies (own projects, honestly labelled)
+- [Travel website 13/13 indexed, 1,168-hotel checker, SA E-Sign, Orange Line tracker](https://sa-tech-services.pages.dev/case-studies)
+
+## Free audit
+- Free website and AI-search audit via WhatsApp +92 321 4331638 - short honest report, no obligation.
+
+## Legal
+- [Privacy Policy](https://sa-tech-services.pages.dev/privacy)
+- [Terms of Service](https://sa-tech-services.pages.dev/terms)
+- Contact: WhatsApp +92 321 4331638, email aftabmunna0786@gmail.com
